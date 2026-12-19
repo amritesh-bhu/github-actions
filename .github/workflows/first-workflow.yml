@@ -11,4 +11,4 @@ jobs:
         run: echo "By github action"
 
       - name: cancel job
-        run: exit 1
+        run: exit 0
