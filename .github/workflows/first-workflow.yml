@@ -9,3 +9,6 @@ jobs:
 
       - name: By github action
         run: echo "By github action"
+
+      - name: cancel job
+        run: exit 1
